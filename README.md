@@ -1,18 +1,28 @@
-# GitHub Repository Bootstrap
+# GivingImpactHarbor
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Philanthropy and CSR intelligence connecting donation, supporter, campaign, project, and stakeholder information to support descriptive impact reporting, inform donor decisions, guide resource allocation, and improve communications.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Charities, foundations, NGOs, and corporate social-responsibility teams may need to understand giving activity, funding opportunities, project progress, stakeholder relationships, and available impact evidence. GivingImpactHarbor is intended to help teams organize this context and make evidence-informed decisions while respecting the privacy and rights of donors and beneficiaries.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The product concept focuses on:
+- Connecting donation, supporter, campaign, project, and stakeholder context.
+- Supporting descriptive reporting on giving activity and project outcomes.
+- Helping users review funding opportunities and donor-related decisions.
+- Informing resource-allocation discussions with visible evidence.
+- Supporting stakeholder and impact communications.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+These are product capability areas to validate, not claims of causal impact attribution, validated impact measurement, donor prediction accuracy, or guaranteed fundraising outcomes. Funding decisions remain under accountable human control.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Product discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not GivingImpactHarbor product capabilities.
 
 ## Why this exists
 
